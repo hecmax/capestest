@@ -1,0 +1,9 @@
+{
+  "name": "HECMAX CAPE STORE",
+  "capes": [
+    { "name": "Cape 1", "author": "hecmax", "file": "Cape 1.gif" },
+    { "name": "Cape 2", "author": "me", "file": "Cape 2.gif" },
+    { "name": "Cape 3", "author": "me", "file": "Cape 3.gif" },
+    { "name": "Cape 4", "author": "me", "file": "Cape 4.gif" }
+  ]
+}
