@@ -1,9 +1,14 @@
 {
-  "name": "The Test Store",
+  "name": "Hek's custom capes",
   "capes": [
-    { "name": "Cape 1", "author": "hecmax", "file": "Cape 1.gif" },
-    { "name": "Cape 2", "author": "me", "file": "Cape 2.gif" },
-    { "name": "Cape 3", "author": "me", "file": "Cape 3.gif" },
-    { "name": "Cape 4", "author": "me", "file": "Cape 4.gif" }
+    { "name": "Pacman", "author": "hecmax", "file": "Pacman.gif" },
+    { "name": "Fire", "author": "hecmax", "file": "fire.gif" },
+    { "name": "Code", "author": "hecmax", "file": "code.gif" },
+    { "name": "Matrix Rain", "author": "hecmax", "file": "matrix rain.gif" },
+    { "name": "Macintosh", "author": "hecmax", "file": "macintosh.gif" },
+    { "name": "Drive", "author": "hecmax", "file": "drive.gif" },
+    { "name": "Mario", "author": "hecmax", "file": "mario.gif" },
+    { "name": "Cyberpunk City", "author": "hecmax", "file": "cyberpunk city.gif" },
+    { "name": "Chicken", "author": "hecmax", "file": "chicken.gif" },
   ]
 }
